@@ -8,7 +8,6 @@ This app allows users to take quizzes, fetch random questions from the backend, 
 ## 🚀 Features
 
 ### 🖥️ Frontend
-
 * Built with **React + Vite** for blazing-fast development
 * Styled using **Tailwind CSS**
 * Fetches quiz data from Flask backend
