@@ -1,0 +1,59 @@
+# =================================== #
+#    General / Project-Wide Files     #
+# =================================== #
+
+# IDE and editor configuration
+.idea/
+.vscode/
+
+# Operating System generated files
+.DS_Store
+Thumbs.db
+
+
+# =================================== #
+#        Backend (Python/Flask)       #
+# =================================== #
+
+# Virtual Environment
+backend/venv/
+backend/env/
+
+# Environment variables (never commit secrets)
+backend/.env
+
+# Python bytecode and caches
+backend/__pycache__/
+*.pyc
+
+# Database file (commit the .sql script, not the generated DB)
+backend/quiz.db
+
+# Flask instance folder
+backend/instance/
+
+# Test reports
+backend/.coverage
+
+
+# =================================== #
+#     Frontend (Node.js/Vite/Vue)     #
+# =================================== #
+
+# Node.js dependencies
+frontend/node_modules/
+
+# Production build folder
+frontend/dist/
+
+# Environment variables
+frontend/.env*
+!frontend/.env.example
+
+# Log files
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Vite-specific cache
+frontend/.vite/
