@@ -1,7 +1,3 @@
-Here’s an **extended, well-structured `README.md`** version for your **Online Quiz App (Full-Stack)** — including features, folder structure, tech stack, API info, and deployment instructions:
-
----
-
 # 🧠 Online Quiz App (Full-Stack)
 
 A full-stack **Online Quiz Application** built using **Flask + SQLite (Backend)** and **React + Vite + Tailwind CSS (Frontend)**.
