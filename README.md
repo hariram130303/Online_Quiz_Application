@@ -70,7 +70,7 @@ online-quiz-app/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/online-quiz-app.git
+git clone https://github.com/hariram130303/Online_Quiz_Application.git
 cd online-quiz-app
 ```
 
